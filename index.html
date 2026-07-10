@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моя визитка</title>
+
+  <!-- БАГ №1: стили не подключаются. Проверь имя файла — как он называется на самом деле? -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <!-- TODO: замени на свои инициалы или любимое эмодзи -->❤️
+    <div class="avatar">🧘🏼‍♀️</div>
+
+    <!-- TODO: впиши своё имя -->❤️
+    <h1 class="name">Karimova Aisina</h1>
+
+    <!-- TODO: впиши, кто ты -->❤️
+    <p class="role">Студентка 1 курса српо · будущий фронтендер</p>
+
+    <!-- TODO: пара предложений о себе -->
+    <h2 class="subtitle">Коротко о себе</h2>
+    <ul class="bio">
+        <li>чем занимаюсь: медиа организатор ИТИС, староста 11-505</li>
+        <li>что нравится: учиться</li>
+        <li>что хочется освоить: всё :)</li>
+    </ul>
+
+    <h2 class="subtitle">Чем увлекаюсь</h2>
+    <ul class="interests">
+      <!-- TODO: впиши свои увлечения (можно больше трёх) -->
+      <li>Веб-разработка</li>
+
+      <!-- БАГ №2: этот пункт списка не отображается как надо. Точно ли это тег списка? -->
+      <li>Музыка</li>
+
+      <li>Спорт</li>
+    </ul>
+
+    <div class="actions">
+      <!-- БАГ №3: id этой кнопки не совпадает с тем, что ищет script.js.
+           Кнопка «Показать контакт» не работает (загляни в консоль браузера — F12). -->
+      <button id="contact-btn" class="btn">Показать контакт</button>
+
+      <button id="theme-btn" class="btn btn-ghost">🌙 Тема</button>
+    </div>
+
+
+    <!-- почта спрятана, пока не нажмут кнопку -->
+    <p id="contact" class="contact hidden">
+      <!-- TODO: впиши свою почту --> ❤️
+      ✉️ 20karimovaaisina07@gmail.com
+    </p>
+
+    <div class="profile-link">
+        <a href="https://github.com/aisi007/Fronted.practice" target="_blank" class="social-link">
+            Мой профиль на GitHub
+        </a>
+    </div>
+
+    <div class="reviews">
+        <button id="reviews-btn" class="btn">Показать отзывы</button>
+
+        <div id="reviews-container" class="reviews-container hidden">
+            <h3 class="reviews-title">Отзывы</h3>
+            <ul id="reviews-list" class="reviews-list">
+
+            </ul>
+
+            <div class="review-form">
+                <input type="text" id="review-input" placeholder="Напишите свой отзыв..." class="review-input">
+                <button id="add-review-btn" class="btn btn-small">Добавить</button>
+            </div>
+        </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
